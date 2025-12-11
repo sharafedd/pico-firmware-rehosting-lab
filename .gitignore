@@ -1,0 +1,57 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor and IDE configuration files
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+debug/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.out
+*.so
+
+# Docker build outputs
+docker-build/
+*.tar
+
+# Reverse engineering temporary files
+*.bak
+*.id0
+*.id1
+*.nam
+*.til
+*.i64
+
+# Ignore binaries by default
+*.bin
+*.elf
+*.uf2
+
+# Keep required firmware and memory dumps
+!fw.bin
+!rom.bin
+!sram.bin
+!sshs.elf
+!sshs.uf2
